@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+  <title>地狗集团</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fefefe;
+    }
+
+    /* 公共 Flex */
+    .flex {
+      display: flex;
+    }
+    .column {
+      flex-direction: column;
+    }
+    .center {
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* 图片自适应 */
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* 顶栏 */
+    .topbar {
+      height: 20px;
+      background-color: black;
+      color: white;
+      font-size: 10px;
+      text-align: right;
+      padding-right: 8px;
+      line-height: 20px;
+    }
+
+    /* 导航栏 */
+    .navbar {
+      height: 60px;
+      background: white;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .navbar img {
+      height: 40px;
+      margin-right: 10px;
+    }
+    .logowenzi {
+      font-size: 22px;
+      font-weight: bold;
+      color: #6a1e1e;
+      letter-spacing: 2px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 40px;
+      margin-left: 60px;
+      flex: 1;
+    }
+    .nav-links p {
+      margin: 0;
+      cursor: pointer;
+      color: #333;
+      font-size: 15px;
+    }
+    .nav-links p:hover {
+      color: #6a1e1e;
+    }
+    .search {
+      width: 200px;
+      height: 30px;
+      padding: 0 8px;
+    }
+
+    /* 主区域 */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+    .hero > div {
+      flex: 1;
+      min-width: 300px;
+    }
+    .hero-text {
+      padding: 20px;
+      background-color: #fafafa;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .hero-text h2 {
+      margin: 0;
+      font-size: 24px;
+      font-family: 'Microsoft YaHei', sans-serif;
+    }
+    .hero-text button {
+      padding: 10px 30px;
+      background-color: #6a1e1e;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .hero-text button:hover {
+      background-color: #922020;
+    }
+
+    /* 卡片区域 */
+    .cards {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      margin: 30px;
+      flex-wrap: wrap;
+    }
+    .card {
+      flex: 1;
+      min-width: 280px;
+      max-width: 32%;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card p {
+      text-align: center;
+      margin: 10px 0;
+      font-size: 14px;
+      color: #444;
+    }
+
+    /* 底栏 */
+    .footer {
+      height: 50px;
+      background: black;
+      color: white;
+      text-align: center;
+      line-height: 50px;
+      font-size: 14px;
+    }
+
+    /* ====== 响应式优化 ====== */
+    @media (max-width: 768px) {
+      .nav-links, .search {
+        display: none; /* 手机端隐藏导航和搜索框 */
+      }
+      .navbar {
+        justify-content: space-between;
+      }
+      .hero {
+        flex-direction: column;
+      }
+      .cards {
+        flex-direction: column;
+        align-items: center;
+      }
+      .card {
+        max-width: 90%; /* 手机端卡片占满屏幕 */
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- 顶栏 -->
+  <div class="topbar">集团网站</div>
+
+  <!-- 导航栏 -->
+  <div class="navbar">
+    <img src="https://i.imgs.ovh/2025/09/16/7fWNpp.png" alt="LOGO">
+    <div class="logowenzi">DIGOU</div>
+    <div class="nav-links">
+      <p>主页</p>
+      <p>相关产品</p>
+      <p>合作伙伴</p>
+      <p>生涯</p>
+      <p>联系我们</p>
+    </div>
+    <input type="text" placeholder="搜索.." class="search">
+  </div>
+
+  <!-- 主区域 -->
+  <div class="hero">
+    <div>
+      <img src="https://i.imgs.ovh/2025/09/16/7fHjen.jpeg" alt="日出合照">
+    </div>
+    <div class="hero-text">
+      <h2>地狗集团</h2>
+      <p>地狗集团致力于打造未来年轻化姐妹团养老方式，坚持创新理念与可持续发展，不内耗、不内卷。我们倡导“有钱一起花，没钱凑凑花”，以简单纯粹的方式，营造和谐温暖的养老氛围。在这里，姐妹们相互尊重、相互支持，用创意和爱让生活有滋有味。我们相信，这样的养老模式能让每一位姐妹在岁月中绽放光彩，享受真正幸福的晚年。</p>
+      <button>了解更多</button>
+    </div>
+  </div>
+
+  <!-- 分割线 -->
+  <hr style="margin:50px auto 30px auto; border:0; border-top:2px solid #eee; width:80%;">
+
+  <!-- 标题区 -->
+  <div style="text-align:center; margin-bottom:40px;">
+    <h2 style="font-size:28px; color:#333; font-family:'Microsoft YaHei'; margin:0;"> 精彩瞬间</h2>
+    <p style="color:#777; font-size:16px; margin:8px 0 0 0;">记录一路的点滴</p>
+  </div>
+
+  <!-- 详细介绍卡片 -->
+  <div class="cards">
+    <div class="card">
+      <img src="https://i.imgs.ovh/2025/09/16/7flu6Y.jpeg" alt="诸暨">
+      <p>2023.08.07 于诸暨</p>
+    </div>
+    <div class="card">
+      <img src="https://i.imgs.ovh/2025/09/16/7fppLA.jpeg" alt="上海">
+      <p>2024.12.28 于上海</p>
+    </div>
+    <div class="card">
+      <img src="https://i.imgs.ovh/2025/09/16/7ftEee.jpeg" alt="枫桥">
+      <p>2025.05.01 于枫桥</p>
+    </div>
+  </div>
+
+  <!-- 底栏 -->
+  <div class="footer">未来请敬请期待......</div>
+</body>
+</html>
